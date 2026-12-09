@@ -198,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0213-house-robber-ii) |
 | [0217-contains-duplicate](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0217-contains-duplicate) |
 | [0260-single-number-iii](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0260-single-number-iii) |
+| [0283-move-zeroes](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0283-move-zeroes) |
 | [0322-coin-change](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0347-top-k-frequent-elements) |
 | [0416-partition-equal-subset-sum](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0416-partition-equal-subset-sum) |
@@ -426,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0283-move-zeroes](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0283-move-zeroes) |
 | [0633-sum-of-square-numbers](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0633-sum-of-square-numbers) |
 | [0658-find-k-closest-elements](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0658-find-k-closest-elements) |
 | [0680-valid-palindrome-ii](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0680-valid-palindrome-ii) |
