@@ -181,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0011-container-with-most-water) |
 | [0031-next-permutation](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0042-trapping-rain-water) |
 | [0051-n-queens](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0051-n-queens) |
@@ -350,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0011-container-with-most-water) |
 | [0044-wildcard-matching](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0044-wildcard-matching) |
 | [0678-valid-parenthesis-string](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0680-valid-palindrome-ii) |
@@ -431,6 +433,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0011-container-with-most-water) |
 | [0031-next-permutation](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0141-linked-list-cycle) |
