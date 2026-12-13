@@ -7,7 +7,7 @@ FROM(
         Dense_Rank() Over(
             partition by e.departmentid
             order by e.salary Desc
-        ) as rank_num    
+        ) as rank_num
     FROM
     Employee AS e
     INNER JOIN Department AS d
