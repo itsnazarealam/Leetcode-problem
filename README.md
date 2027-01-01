@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0496-next-greater-element-i) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0451-sort-characters-by-frequency) |
 | [1189-maximum-number-of-balloons](https://github.com/itsnazarealam/Leetcode-problem/tree/master/1189-maximum-number-of-balloons) |
@@ -215,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0213-house-robber-ii) |
 | [0217-contains-duplicate](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0238-product-of-array-except-self) |
 | [0260-single-number-iii](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0260-single-number-iii) |
 | [0283-move-zeroes](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0283-move-zeroes) |
@@ -382,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0056-merge-intervals) |
 | [0169-majority-element](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0451-sort-characters-by-frequency) |
 | [0539-minimum-time-difference](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0539-minimum-time-difference) |
@@ -595,6 +599,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/itsnazarealam/Leetcode-problem/tree/master/0229-majority-element-ii) |
 ## Quickselect
 |  |
 | ------- |
